@@ -1,7 +1,5 @@
 node_modules/
+build/
 .env
 .env.*
 !.env.example
-server/data/runs/
-server/data/cache.json
-client/build/
