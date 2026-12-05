@@ -1,0 +1,639 @@
+/* =========================================
+   SUNFLOWER SUMMER — PINTEREST AESTHETIC
+   Butter Yellow | Vanilla | Sage | Gold
+========================================= */
+
+:root {
+     --bg1: #fffbed;
+     --bg2: #f8f0d9;
+
+     --ink: #51452f;
+     --muted: #98896c;
+
+     --primary: #d5ac48;
+     --primary-dark: #aa8130;
+     --primary-ink: #fffdf5;
+
+     --accent: #e6ca7c;
+
+     --card-border: #eee2bd;
+     --card-shadow: 0 8px 25px rgba(155, 125, 61, 0.09);
+
+     --hover: #fff8e6;
+     --header-bg: rgba(255, 253, 244, 0.88);
+
+     --th-bg: #f6ebc9;
+     --row-alt: #fffaf0;
+     --code-bg: #faf5e7;
+
+     --ok: #69866a;
+     --ok-bg: #eaf2e6;
+
+     --fail: #b96e57;
+     --fail-bg: #faece5;
+
+     --err: #9b793d;
+     --err-bg: #fbf1d8;
+
+     --bar: #c6a052;
+
+     --radius: 19px;
+
+     /* Delicate sunflower SVG */
+     --sunflower: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cg transform='translate(60 60)'%3E%3Cg fill='%23e6bf57'%3E%3Cellipse cy='-31' rx='9' ry='24'/%3E%3Cellipse cy='-31' rx='9' ry='24' transform='rotate(45)'/%3E%3Cellipse cy='-31' rx='9' ry='24' transform='rotate(90)'/%3E%3Cellipse cy='-31' rx='9' ry='24' transform='rotate(135)'/%3E%3Cellipse cy='-31' rx='9' ry='24' transform='rotate(180)'/%3E%3Cellipse cy='-31' rx='9' ry='24' transform='rotate(225)'/%3E%3Cellipse cy='-31' rx='9' ry='24' transform='rotate(270)'/%3E%3Cellipse cy='-31' rx='9' ry='24' transform='rotate(315)'/%3E%3C/g%3E%3Ccircle r='19' fill='%238e683b'/%3E%3Ccircle r='15' fill='%237a5833'/%3E%3Ccircle cx='-5' cy='-5' r='2' fill='%23d9b16a'/%3E%3Ccircle cx='6' cy='-4' r='2' fill='%23d9b16a'/%3E%3Ccircle cx='1' cy='5' r='2' fill='%23d9b16a'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* ---------- GLOBAL ---------- */
+
+* {
+     box-sizing: border-box;
+}
+
+html {
+     scroll-behavior: smooth;
+}
+
+body {
+     margin: 0;
+     min-height: 100vh;
+     font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+     color: var(--ink);
+
+     background:
+          radial-gradient(circle at 8% 12%,
+               rgba(244, 222, 161, .25),
+               transparent 30%),
+          radial-gradient(circle at 90% 80%,
+               rgba(208, 199, 157, .18),
+               transparent 32%),
+          linear-gradient(140deg, #fffdf5, #fbf4e2, #f8f0dc) fixed;
+}
+
+.app {
+     position: relative;
+     z-index: 1;
+     max-width: 1000px;
+     margin: 0 auto;
+     padding: 25px 20px 130px;
+}
+
+/* ---------- HEADER ---------- */
+
+header {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     flex-wrap: wrap;
+     gap: 12px;
+
+     padding: 19px 22px;
+
+     background: var(--header-bg);
+     border: 1px solid #eee2c4;
+     border-radius: 20px;
+
+     box-shadow: 0 6px 22px rgba(145, 119, 61, .07);
+     backdrop-filter: blur(12px);
+}
+
+h1 {
+     margin: 0;
+     color: #9b7837;
+
+     font-family: Georgia, "Times New Roman", serif;
+     font-size: 25px;
+     font-weight: 500;
+     letter-spacing: .2px;
+}
+
+h1::after {
+     content: " ✳";
+     color: #d2aa4c;
+     font-size: 19px;
+}
+
+h2 {
+     margin: 28px 0 12px;
+     color: #9b7837;
+
+     font-family: Georgia, "Times New Roman", serif;
+     font-size: 20px;
+     font-weight: 500;
+}
+
+h2::before {
+     content: "✧ ";
+     color: #c6a052;
+     font-size: 16px;
+}
+
+h3 {
+     margin: 8px 0;
+     color: #98763b;
+     font-family: Georgia, serif;
+     font-weight: 500;
+     font-size: 16px;
+}
+
+nav {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 8px;
+}
+
+/* ---------- BUTTONS ---------- */
+
+button {
+     padding: 9px 17px;
+
+     border: 1px solid #e9d9ae;
+     border-radius: 30px;
+
+     background: #fffdf6;
+     color: #625337;
+
+     cursor: pointer;
+     font-size: 14px;
+     font-weight: 600;
+
+     transition: all .22s ease;
+}
+
+button:hover:not(:disabled) {
+     background: #fff5d9;
+     transform: translateY(-2px);
+     box-shadow: 0 4px 12px rgba(160, 128, 58, .12);
+}
+
+button:disabled {
+     opacity: .6;
+     cursor: wait;
+}
+
+.tab.active {
+     background: #d5b45e;
+     color: #fffdf5;
+     border-color: #b79441;
+     box-shadow: 0 3px 10px rgba(170, 135, 58, .17);
+}
+
+.primary {
+     padding: 11px 22px;
+
+     background: linear-gradient(135deg, #e5ca7e, #c9a34c);
+     color: white;
+     border-color: #bd9844;
+
+     box-shadow: 0 4px 12px rgba(160, 128, 58, .15);
+}
+
+.primary:hover:not(:disabled) {
+     background: #b58e3d;
+     color: white;
+}
+
+.danger {
+     color: var(--fail);
+}
+
+/* ---------- INPUTS ---------- */
+
+input,
+textarea {
+     width: 100%;
+     padding: 11px 13px;
+
+     border: 1px solid #e9dbb9;
+     border-radius: 13px;
+
+     background: #fffef9;
+     color: var(--ink);
+
+     font-size: 14px;
+     transition: all .2s ease;
+}
+
+input:focus,
+textarea:focus {
+     outline: none;
+     border-color: #d0aa57;
+     box-shadow: 0 0 0 3px rgba(208, 170, 87, .13);
+}
+
+input::placeholder,
+textarea::placeholder {
+     color: #b4a78b;
+}
+
+.code {
+     font-family: Consolas, monospace;
+     font-size: 13px;
+}
+
+/* ---------- CARDS ---------- */
+
+.card {
+     position: relative;
+
+     padding: 17px;
+     margin-bottom: 15px;
+
+     background: rgba(255, 254, 249, .92);
+     border: 1px solid var(--card-border);
+     border-radius: var(--radius);
+
+     box-shadow: var(--card-shadow);
+
+     transition: transform .22s ease, box-shadow .22s ease;
+}
+
+.card:hover {
+     transform: translateY(-2px);
+     box-shadow: 0 12px 25px rgba(155, 125, 61, .12);
+}
+
+.card.best {
+     border-color: #b8c5a0;
+}
+
+.clickable {
+     cursor: pointer;
+}
+
+.clickable:hover {
+     background: #fff9e9;
+}
+
+/* ---------- LAYOUT ---------- */
+
+.row {
+     display: flex;
+     gap: 8px;
+     align-items: center;
+     margin: 6px 0;
+}
+
+.actions {
+     display: flex;
+     gap: 10px;
+     align-items: center;
+     flex-wrap: wrap;
+     margin: 22px 0;
+}
+
+.hint {
+     color: var(--muted);
+     font-size: 13px;
+}
+
+.warn {
+     color: var(--fail);
+     font-size: 13px;
+}
+
+.error {
+     color: var(--fail);
+     background: var(--fail-bg);
+     border: 1px solid #eed2c6;
+     padding: 12px 15px;
+     border-radius: 13px;
+     margin-top: 14px;
+     font-size: 14px;
+}
+
+/* ---------- RESULTS ---------- */
+
+.summary {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+     gap: 19px 16px;
+     margin-top: 17px;
+}
+
+.big {
+     font-family: Georgia, serif;
+     font-size: 34px;
+     font-weight: 500;
+     margin: 4px 0;
+     color: #a5833f;
+}
+
+.bar {
+     height: 9px;
+     background: #eee4c9;
+     border-radius: 20px;
+     overflow: hidden;
+     margin-bottom: 7px;
+}
+
+.bar div {
+     height: 100%;
+     background: linear-gradient(90deg, #dfc47c, #b99a55);
+     border-radius: 20px;
+}
+
+/* ---------- TABLE ---------- */
+
+table {
+     width: 100%;
+     border-collapse: separate;
+     border-spacing: 0;
+
+     background: #fffef9;
+     border: 1px solid #eadfbe;
+     border-radius: 15px;
+     overflow: hidden;
+}
+
+th {
+     background: var(--th-bg);
+     color: #76623d;
+}
+
+th,
+td {
+     padding: 10px;
+     border-bottom: 1px solid #f0e7d0;
+     text-align: left;
+     font-size: 14px;
+}
+
+tbody tr:nth-child(even) td:first-child {
+     background: var(--row-alt);
+}
+
+.cell {
+     cursor: pointer;
+     font-weight: 700;
+     text-align: center;
+}
+
+.cell.ok {
+     background: var(--ok-bg);
+     color: var(--ok);
+}
+
+.cell.fail {
+     background: var(--fail-bg);
+     color: var(--fail);
+}
+
+.cell.err {
+     background: var(--err-bg);
+     color: var(--err);
+}
+
+.cell.sel {
+     outline: 3px solid var(--primary);
+     outline-offset: -3px;
+}
+
+.detail {
+     margin-top: 18px;
+}
+
+/* ---------- CODE ---------- */
+
+pre {
+     background: var(--code-bg);
+     border: 1px solid #ede2c7;
+     padding: 13px;
+     border-radius: 13px;
+
+     white-space: pre-wrap;
+     word-break: break-word;
+}
+
+.okText {
+     color: var(--ok);
+}
+
+.failText {
+     color: var(--fail);
+}
+
+/* =========================================
+   SUNFLOWER DECORATIONS
+========================================= */
+
+/* Decorative sunflower corners */
+
+html::before,
+body::before,
+body::after {
+     content: "";
+     position: fixed;
+
+     background-image: var(--sunflower);
+     background-position: center;
+     background-size: contain;
+     background-repeat: no-repeat;
+
+     pointer-events: none;
+     z-index: 0;
+}
+
+html::before {
+     top: -20px;
+     right: -18px;
+     width: 155px;
+     height: 155px;
+     opacity: .68;
+     transform: rotate(14deg);
+}
+
+body::before {
+     bottom: -25px;
+     left: -20px;
+     width: 185px;
+     height: 185px;
+     opacity: .62;
+     transform: rotate(-15deg);
+}
+
+body::after {
+     bottom: 18px;
+     right: 18px;
+     width: 85px;
+     height: 85px;
+     opacity: .38;
+     transform: rotate(12deg);
+}
+
+/* ---------- Floating golden sparkles ---------- */
+
+@keyframes floatUp {
+
+     0%,
+     100% {
+          transform: translateY(0) rotate(0deg);
+     }
+
+     50% {
+          transform: translateY(-12px) rotate(12deg);
+     }
+}
+
+.app::before,
+.app::after,
+header::before,
+header::after {
+     content: "✧";
+     position: fixed;
+     pointer-events: none;
+     z-index: 2;
+
+     color: #c9a755;
+     font-family: Georgia, serif;
+
+     animation: floatUp 6s ease-in-out infinite;
+}
+
+.app::before {
+     top: 27%;
+     left: 4%;
+     font-size: 28px;
+     opacity: .65;
+}
+
+.app::after {
+     top: 62%;
+     right: 5%;
+     font-size: 19px;
+     opacity: .55;
+     animation-delay: 1.5s;
+}
+
+header::before {
+     top: 45%;
+     right: 15%;
+     font-size: 17px;
+     opacity: .55;
+     animation-delay: 2s;
+}
+
+header::after {
+     top: 75%;
+     left: 13%;
+     font-size: 14px;
+     opacity: .5;
+     animation-delay: 3s;
+}
+
+/* ---------- Scrollbar ---------- */
+
+::-webkit-scrollbar {
+     width: 8px;
+}
+
+::-webkit-scrollbar-track {
+     background: #faf4e5;
+}
+
+::-webkit-scrollbar-thumb {
+     background: #d9c17e;
+     border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+     background: #b99a55;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 700px) {
+
+     html::before,
+     body::before,
+     body::after,
+     .app::before,
+     .app::after,
+     header::before,
+     header::after {
+          display: none;
+     }
+
+     .app {
+          padding: 15px 12px 100px;
+     }
+
+     header {
+          padding: 14px;
+     }
+
+     h1 {
+          font-size: 21px;
+     }
+
+     .summary {
+          grid-template-columns: 1fr;
+     }
+
+     th,
+     td {
+          padding: 8px 6px;
+          font-size: 12px;
+     }
+}
+
+/* ---------- Accessibility ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+     *,
+     *::before,
+     *::after {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+     }
+}
+
+/* ---------- SELECT (prompt optimizer dropdown) ---------- */
+
+select {
+     flex: 1;
+     min-width: 180px;
+     padding: 11px 13px;
+
+     border: 1px solid #e9dbb9;
+     border-radius: 13px;
+
+     background: #fffef9;
+     color: var(--ink);
+
+     font-family: inherit;
+     font-size: 14px;
+     cursor: pointer;
+     transition: all .2s ease;
+}
+
+select:focus {
+     outline: none;
+     border-color: #d0aa57;
+     box-shadow: 0 0 0 3px rgba(208, 170, 87, .13);
+}
+
+/* ---------- INCLUDE-IN-RUN TICK BOX (prompt editor) ---------- */
+
+.include-label {
+     display: flex;
+     align-items: center;
+     gap: 7px;
+     white-space: nowrap;
+     cursor: pointer;
+}
+
+/* Cancels the global "input" rule, which would stretch the checkbox to full width */
+.include-box {
+     width: 18px;
+     height: 18px;
+     padding: 0;
+     margin: 0;
+     cursor: pointer;
+     accent-color: var(--primary);
+}
+
+.include-box:focus {
+     box-shadow: none;
+}
